@@ -1,2 +1,2 @@
+Pour le dernier cours j'ai voulu faire un petit jeu interactif amusant. Je n'ai plus de photo de ma maquette mais j'ai été en mesure de retrouvé le code. En gros, le jeu étais un petit labyrinthe en carton. La couleur du labyrinthe changeait selon le sens qu'on le tournait et une fois arrivé à la fin la bille en ,étal venait cogner une autre bille en métal et un son sonnait pour indiquer la réussite du jeu. 
 <img width="1911" height="947" alt="adafruit - lanyrinthe" src="https://github.com/user-attachments/assets/7cb2f8ff-e836-4e28-bb08-6175908e1312" />
-
