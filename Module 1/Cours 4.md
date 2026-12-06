@@ -1,2 +1,2 @@
-<img width="1482" height="733" alt="Capture d’écran 2026-12-06 094310" src="https://github.com/user-attachments/assets/01fc8270-0255-4b38-a003-35b15d00627b" />
+<img width="1911" height="947" alt="adafruit - lanyrinthe" src="https://github.com/user-attachments/assets/7cb2f8ff-e836-4e28-bb08-6175908e1312" />
 
