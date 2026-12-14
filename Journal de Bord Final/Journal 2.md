@@ -17,7 +17,8 @@ La journée même de l'exposition nous avons rencontré des problèmes avec le c
 
 Réussite et pertinence du projet. 
 
-Je penses que notre projet à été une grande réussite. Notre but était de rassembler les gens et de les pousser à faires des défis et on peut dire que c'est mission accomplis. Les gens ont vraiment participer et fait les défis. Les rétroactions ont toutes été positives, autant au niveau des jury que des persones qui sont venu à notre kiosque.
+Je pense que notre projet a été une grande réussite. Notre but était de rassembler les gens et de les pousser à faire des défis, et on peut dire que c'est mission accomplie. Les gens ont vraiment participé et fait les défis. Les rétroactions ont toutes été positives, autant au niveau des jurys que des personnes qui sont venues à notre kiosque. Ainsi, je pense qu'un projet comme ça dans un temps 
+Où les gens ont de plus en plus de difficulté à socialiser est très pertinent car ça rassemble les gens et les pousse à vivre dans le moment présent. Je suis personnellement très fière de ce que moi et mon équipe avons accompli. Bien évidemment, avoir eu plus de temps le projet aurait été encore plus poussé, mais considérant le temps que nous avons eu, je pense que nous avons relevé le défi.
 
 https://github.com/user-attachments/assets/26042c01-3f73-44bd-9399-93850f8b6378
 
