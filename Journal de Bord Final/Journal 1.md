@@ -7,6 +7,7 @@ On voulait faire quelque chose d'interactif qui allait utiliser plusieurs des no
 
 
 Étape 2 : attribution des rôles et plan d'action
+
 Pour que le projet aille bien, on décider de s'attribuer des rôle selon nos compétences respectives. Mira s'est occupé de la boîte en carton. Rebecka, s'est occuper de la programmation de la poupée. Moi et Christopher on s'est occuper des pièces à modéliser en 3D. Christopher s'est concentré sur le système de yeux et de l'assemblage du meuble. Et finalement pour ma part je me suis occupé de la poupée (la couture, l'intégration des composantes électroniques, etc.)
 <img width="3024" height="4032" alt="Image (10)" src="https://github.com/user-attachments/assets/7b64d446-0717-46aa-8ac7-c366efe9ae9f" />
 <img width="1126" height="1500" alt="Image (8)" src="https://github.com/user-attachments/assets/e777eb6e-d36c-41e9-a08c-331bb7336587" />
