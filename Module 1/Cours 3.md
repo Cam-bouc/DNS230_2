@@ -1,3 +1,2 @@
-
-
+Pour ce projet, j'ai fait un code pour que selon la direction dans laquelle la carte est penchée (haut, bas, gauche ou droite), les lumières DEL changent de couleur. Lorsqu’une accélération de 3g est détectée, les lumières deviennent vertes et un son « Magic Wand » est joué. 
 <img width="1907" height="880" alt="adafruit - projet 2" src="https://github.com/user-attachments/assets/0761ae64-66a3-4860-82f5-02441695126a" />
